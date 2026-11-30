@@ -1,2 +1,2 @@
-这四份是同一本 PDF 拆开的，因为单文件推送会超时。在本目录执行：
-copy /b DeepSeek-Harness-Practical-Guide-zh-CN.part01+DeepSeek-Harness-Practical-Guide-zh-CN.part02+DeepSeek-Harness-Practical-Guide-zh-CN.part03+DeepSeek-Harness-Practical-Guide-zh-CN.part04 DeepSeek-Harness-Practical-Guide-zh-CN.pdf
+这七份是同一本 PDF 拆开的。在本目录执行后得到原文件：
+copy /b DeepSeek-Harness-Practical-Guide-zh-CN.part01+DeepSeek-Harness-Practical-Guide-zh-CN.part02+DeepSeek-Harness-Practical-Guide-zh-CN.part03+DeepSeek-Harness-Practical-Guide-zh-CN.part04+DeepSeek-Harness-Practical-Guide-zh-CN.part05+DeepSeek-Harness-Practical-Guide-zh-CN.part06+DeepSeek-Harness-Practical-Guide-zh-CN.part07 DeepSeek-Harness-Practical-Guide-zh-CN.pdf
